@@ -1,0 +1,6 @@
+@use '../estilos/mixins.scss';
+
+.boton-agregar {
+  @include mixins.boton-agregar;
+  margin: 16px;
+}

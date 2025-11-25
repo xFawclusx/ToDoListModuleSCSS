@@ -1,0 +1,13 @@
+@use '../estilos/mixins.scss';
+@use './variables.scss' as *;
+.inputAgregar {
+  width: 400px;
+  height: 48px;
+  background-color: transparent;
+  border: 0px solid transparent;
+  font-family: $fuente-principal;
+  color: $color-texto;
+  font-size: 24px;
+  margin: 12px;
+  outline: none;
+}

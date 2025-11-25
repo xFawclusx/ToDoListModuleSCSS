@@ -1,0 +1,65 @@
+@use './variables.scss' as var;
+@use './mixins.scss' as mixins;
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var.$fuente-principal;
+}
+
+html, body{
+  margin-top: 16px;
+  background-color: var.$color-fondo;
+  color: var.$color-texto;
+}
+.botones-header {
+  display: flex;
+}
+.contenedorGeneral {
+  @include mixins.alinear-texto;
+}
+.contenedorTareas {
+  @include mixins.contenedor-tareas;
+}
+h1 {
+  font-size: 36px;
+  
+  text-align: left;
+  
+}
+.app{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.expandir {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  
+  background-color: transparent;
+  border: 2px solid white; /* Borde blanco por defecto */
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  svg { font-size: 1.2rem; }
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: scale(1.05);
+  }
+  
+  &:active { transform: scale(0.95); }
+}
+.titulo{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 512px;
+  margin-bottom: 16px;
+}

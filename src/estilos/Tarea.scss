@@ -1,0 +1,53 @@
+@use './variables.scss' as var;
+.tarea{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+    width: 600px;
+    margin-top: 16px;
+    background-color: var.$color-terciario;
+    border-radius: var.$radio-bordes;
+    padding: 16px;
+}
+.botonesGrupo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* APLICAMOS EL ESTILO A LOS 3 BOTONES JUNTOS */
+.botonIcono, 
+.botonEliminar {  /* <--- Agregamos esta clase aquí */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px; 
+  height: 40px;
+  
+  background-color: transparent; 
+  border: 1px solid #666;        
+  border-radius: 6px;            
+  color: white;                  
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  /* Tamaño del ícono */
+  svg {
+    font-size: 1.2rem;
+  }
+
+  &:hover {
+    border-color: #fff;
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+}
+
+.botonEliminar {
+
+  &:hover {
+    border-color: #ff4444;
+    color: #ff4444;
+    background-color: rgba(255, 68, 68, 0.1);
+  }
+}

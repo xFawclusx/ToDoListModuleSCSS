@@ -1,0 +1,25 @@
+@use './variables.scss' as *;
+@use '../estilos/mixins.scss';
+.textoTarea{
+    max-width: 500px;
+    color: $color-texto;    
+    display: flex;
+    align-items: center;
+    max-height: 48px; // Ajusta según lo que necesites
+}
+p{
+    font-size: 24px;
+    max-height: 70px;
+    max-width: 90%;
+    word-break: break-word;
+    white-space: normal;
+    overflow-wrap: break-word;
+    overflow-y: auto;
+    padding: 8px;
+}
+.check {
+    @include mixins.check;
+}
+.tachado {
+  text-decoration: line-through;
+}

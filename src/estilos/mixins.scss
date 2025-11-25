@@ -1,0 +1,76 @@
+@use './variables.scss' as *;
+@mixin boton-estilo {
+    width: 48px;
+    height: 48px;
+    padding-left: 8px;
+    padding-right: 8px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    border: 2px solid white;
+    border-radius: $radio-bordes;
+    background-color: transparent;
+    color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+@mixin boton-agregar{
+    @include boton-estilo;
+    font-size: 32px;
+    &:hover {
+    background-color: $color-agregar;
+    }
+}
+@mixin boton-eliminar{
+    @include boton-estilo;
+    font-size: 32px;
+    &:hover {
+        background-color: $color-eliminar;
+    }
+}
+@mixin input{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 512px;
+    height: 80px;
+    border-radius: $radio-bordes;
+    background-color: $color-secundario;
+}
+@mixin alinear-texto{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+@mixin contenedor-tareas{
+    border-radius: 8px;
+    width: 512px;
+    min-height: 304px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+@mixin check{
+    -webkit-appearance: none;
+    appearance: none;
+    width: 24px;
+    height: 24px;       
+    background-color: transparent;
+    opacity: 1;
+    cursor: pointer;
+    border: 2px solid white;
+    position: relative;
+    border-radius: $radio-bordes;
+    &:checked::after {
+      content: "";
+    position: absolute;
+    width: 6px;
+    height: 12px;
+    border: solid #ffffff;
+    border-width: 0 3.5px 3.5px 0;
+    transform: rotate(45deg);
+    /* Ajuste manual para centrar visualmente */
+    top: 0.2px;    /* mueve hacia abajo */
+    left: 5.5px;   /* mueve hacia la derecha */
+    }
+}
